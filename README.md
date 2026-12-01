@@ -4,6 +4,10 @@ Undergraduate thesis (TCC), Physics, Universidade Federal de São Carlos (UFSCar
 
 [!\[Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/PPavoleti/tcc-pinn-harmonic-oscillator/blob/main/PINN_osc_harmonico_PVI.ipynb)
 
+[!\[Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/161RYzRHbnJHuSMIF4zm6S2pbOtedW3pl?usp=sharing)
+
+
+
 ## Overview
 
 A physics-informed neural network (PINN) written in PyTorch that solves the initial value problem of the underdamped harmonic oscillator:
